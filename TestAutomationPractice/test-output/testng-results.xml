@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="22" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-16T10:37:57 IST" name="Default suite" finished-at="2026-06-16T10:46:32 IST" duration-ms="515622">
+    <groups>
+    </groups>
+    <test started-at="2026-06-16T10:37:57 IST" name="Default test" finished-at="2026-06-16T10:46:32 IST" duration-ms="515622">
+      <class name="com.test.automation.BaseTest">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:37:59 IST" name="beforeMethod" finished-at="2026-06-16T10:38:23 IST" duration-ms="23369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="GUI_ELEMENTS(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:23 IST" name="GUI_ELEMENTS" data-provider="formData" finished-at="2026-06-16T10:38:26 IST" duration-ms="3691" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rajesh]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[rajesh18@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[9876543210']]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Guntur]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GUI_ELEMENTS -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:27 IST" name="afterMethod" finished-at="2026-06-16T10:38:27 IST" duration-ms="737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:27 IST" name="beforeMethod" finished-at="2026-06-16T10:38:36 IST" duration-ms="8952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="GUI_ELEMENTS(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:36 IST" name="GUI_ELEMENTS" data-provider="formData" finished-at="2026-06-16T10:38:39 IST" duration-ms="3123" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bhuvi]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bhuvi17@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[0987654321']]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Bangalore]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GUI_ELEMENTS -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:39 IST" name="afterMethod" finished-at="2026-06-16T10:38:40 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:40 IST" name="beforeMethod" finished-at="2026-06-16T10:38:52 IST" duration-ms="12754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="GUI_ELEMENTS(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:52 IST" name="GUI_ELEMENTS" data-provider="formData" finished-at="2026-06-16T10:38:56 IST" duration-ms="3143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Siva]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[siva123@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[9876540321']]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Vizag]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GUI_ELEMENTS -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:56 IST" name="afterMethod" finished-at="2026-06-16T10:38:56 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:38:56 IST" name="beforeMethod" finished-at="2026-06-16T10:39:04 IST" duration-ms="7360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="GUI_ELEMENTS(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:04 IST" name="GUI_ELEMENTS" data-provider="formData" finished-at="2026-06-16T10:39:07 IST" duration-ms="3239" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Lucky]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[lucky123@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[7890654321']]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Narasaraopet]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GUI_ELEMENTS -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:07 IST" name="afterMethod" finished-at="2026-06-16T10:39:07 IST" duration-ms="440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:07 IST" name="beforeMethod" finished-at="2026-06-16T10:39:20 IST" duration-ms="12718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="GUI_ELEMENTS(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:20 IST" name="GUI_ELEMENTS" data-provider="formData" finished-at="2026-06-16T10:39:24 IST" duration-ms="3711" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bobby]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bobby123@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[7654321890']]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Hyderabad]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GUI_ELEMENTS -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:24 IST" name="afterMethod" finished-at="2026-06-16T10:39:24 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:24 IST" name="beforeMethod" finished-at="2026-06-16T10:39:33 IST" duration-ms="8605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="GUI_ELEMENTS(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:33 IST" name="GUI_ELEMENTS" data-provider="formData" finished-at="2026-06-16T10:39:36 IST" duration-ms="3375" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sai]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sai123@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[8765904321']]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Chennai]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GUI_ELEMENTS -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:36 IST" name="afterMethod" finished-at="2026-06-16T10:39:37 IST" duration-ms="440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:37 IST" name="beforeMethod" finished-at="2026-06-16T10:39:47 IST" duration-ms="10034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Radio_and_CheckButtons()[pri:2, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:39:47 IST" name="Radio_and_CheckButtons" finished-at="2026-06-16T10:40:17 IST" duration-ms="30867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Radio_and_CheckButtons -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:40:17 IST" name="afterMethod" finished-at="2026-06-16T10:40:36 IST" duration-ms="18989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:40:36 IST" name="beforeMethod" finished-at="2026-06-16T10:41:22 IST" duration-ms="45667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="uploadfiles()[pri:3, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:41:22 IST" name="uploadfiles" finished-at="2026-06-16T10:41:23 IST" duration-ms="1282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadfiles -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:41:23 IST" name="afterMethod" finished-at="2026-06-16T10:41:24 IST" duration-ms="864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:41:24 IST" name="beforeMethod" finished-at="2026-06-16T10:41:38 IST" duration-ms="13779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Pagination_Table()[pri:4, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:41:38 IST" name="Pagination_Table" finished-at="2026-06-16T10:41:55 IST" duration-ms="17185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Pagination_Table -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:41:55 IST" name="afterMethod" finished-at="2026-06-16T10:41:56 IST" duration-ms="643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:41:56 IST" name="beforeMethod" finished-at="2026-06-16T10:42:16 IST" duration-ms="20348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Forms(java.lang.String,java.lang.String,java.lang.String)[pri:5, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:16 IST" name="Forms" data-provider="paragraph" finished-at="2026-06-16T10:42:21 IST" duration-ms="5072" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[My name is Rajesh]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[I am from Guntur,Andhra Pradesh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[I completed my Graduation in CSE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Forms -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:21 IST" name="afterMethod" finished-at="2026-06-16T10:42:22 IST" duration-ms="695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:22 IST" name="beforeMethod" finished-at="2026-06-16T10:42:34 IST" duration-ms="11925" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Search(java.lang.String)[pri:6, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:34 IST" name="Search" data-provider="searchdata" finished-at="2026-06-16T10:42:40 IST" duration-ms="5625" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Books]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Search -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:40 IST" name="afterMethod" finished-at="2026-06-16T10:42:40 IST" duration-ms="915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:40 IST" name="beforeMethod" finished-at="2026-06-16T10:42:47 IST" duration-ms="6316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Dynamicbutton()[pri:7, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:47 IST" name="Dynamicbutton" finished-at="2026-06-16T10:42:48 IST" duration-ms="757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Dynamicbutton -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:48 IST" name="afterMethod" finished-at="2026-06-16T10:42:48 IST" duration-ms="477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:48 IST" name="beforeMethod" finished-at="2026-06-16T10:42:54 IST" duration-ms="6152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="AlertsandPopups()[pri:8, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:54 IST" name="AlertsandPopups" finished-at="2026-06-16T10:42:58 IST" duration-ms="3452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AlertsandPopups -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:58 IST" name="afterMethod" finished-at="2026-06-16T10:42:58 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:42:58 IST" name="beforeMethod" finished-at="2026-06-16T10:43:10 IST" duration-ms="11593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="window_Handling()[pri:9, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:10 IST" name="window_Handling" finished-at="2026-06-16T10:43:11 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- window_Handling -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:11 IST" name="afterMethod" finished-at="2026-06-16T10:43:11 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:11 IST" name="beforeMethod" finished-at="2026-06-16T10:43:24 IST" duration-ms="12925" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="multiple_windowHandling()[pri:10, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:24 IST" name="multiple_windowHandling" finished-at="2026-06-16T10:43:27 IST" duration-ms="2269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiple_windowHandling -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:27 IST" name="afterMethod" finished-at="2026-06-16T10:43:27 IST" duration-ms="688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:27 IST" name="beforeMethod" finished-at="2026-06-16T10:43:31 IST" duration-ms="3442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Mouse_Hover()[pri:11, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:31 IST" name="Mouse_Hover" finished-at="2026-06-16T10:43:35 IST" duration-ms="3771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Mouse_Hover -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:35 IST" name="afterMethod" finished-at="2026-06-16T10:43:35 IST" duration-ms="482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:35 IST" name="beforeMethod" finished-at="2026-06-16T10:43:47 IST" duration-ms="12373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="DoubleClick()[pri:12, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:47 IST" name="DoubleClick" finished-at="2026-06-16T10:43:49 IST" duration-ms="1238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoubleClick -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:49 IST" name="afterMethod" finished-at="2026-06-16T10:43:49 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:49 IST" name="beforeMethod" finished-at="2026-06-16T10:43:52 IST" duration-ms="3052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="DragandDrop()[pri:13, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:43:52 IST" name="DragandDrop" finished-at="2026-06-16T10:44:11 IST" duration-ms="18787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DragandDrop -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:11 IST" name="afterMethod" finished-at="2026-06-16T10:44:29 IST" duration-ms="18227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:29 IST" name="beforeMethod" finished-at="2026-06-16T10:44:40 IST" duration-ms="11151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Slider()[pri:14, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:40 IST" name="Slider" finished-at="2026-06-16T10:44:43 IST" duration-ms="2477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Slider -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:43 IST" name="afterMethod" finished-at="2026-06-16T10:44:43 IST" duration-ms="456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:43 IST" name="beforeMethod" finished-at="2026-06-16T10:44:50 IST" duration-ms="6861" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Scrolling_Dropdown()[pri:15, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:50 IST" name="Scrolling_Dropdown" finished-at="2026-06-16T10:44:52 IST" duration-ms="2096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Scrolling_Dropdown -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:52 IST" name="afterMethod" finished-at="2026-06-16T10:44:53 IST" duration-ms="491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:44:53 IST" name="beforeMethod" finished-at="2026-06-16T10:45:07 IST" duration-ms="14758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="LaptopLinks()[pri:16, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:45:07 IST" name="LaptopLinks" finished-at="2026-06-16T10:46:00 IST" duration-ms="52812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LaptopLinks -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:46:00 IST" name="afterMethod" finished-at="2026-06-16T10:46:01 IST" duration-ms="794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:46:01 IST" name="beforeMethod" finished-at="2026-06-16T10:46:09 IST" duration-ms="7714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Broken_Links()[pri:17, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:46:09 IST" name="Broken_Links" finished-at="2026-06-16T10:46:32 IST" duration-ms="23059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Broken_Links -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.automation.BaseTest@74e52ef6]" started-at="2026-06-16T10:46:32 IST" name="afterMethod" finished-at="2026-06-16T10:46:32 IST" duration-ms="412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- com.test.automation.BaseTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
